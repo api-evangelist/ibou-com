@@ -1,0 +1,30 @@
+aid: ibou-com
+name: ibou
+description: 'ibou is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/ibou-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-21'
+modified: '2026-12-21'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://www.ibou.com/
+- type: Documentation
+  url: https://platform.ibou.com/documentation
+x-submission-notes: French web search API for LLMs/agents on its own crawl, index and ranking (hosted
+  in France). REST POST https://platform.ibou.com/api/v1/{urls,results,passage,page}, X-API-Key, unit-priced
+  per call; Pricing page on platform.ibou.com. Requested by email to Kin 12-21.
+x-submission-probe: platform root 200; fake 404; docs 200 (/documentation); llms.txt 404; openapi.json
+  404
