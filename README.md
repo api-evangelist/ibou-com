@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ibou is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+ibou is a French web search platform that helps users find news, discovery content and shopping results. It aggregates results from partners and displays them with clear attribution, offering a free service funded by advertising. The site provides a REST API for LLMs and agents to query URLs, search results, passages and pages, priced per call.
 
-**Areas:** Company
+**Areas:** Company · Search · French · LLM · Advertising
 
 ## ibou on APIs.io
 
@@ -103,25 +103,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 13.7** — emerging · rubric 0.42.1 · scored 2026-12-21
+**Kin Score 15.3** — emerging · rubric 0.43.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.3 |
 | Access clarity | 42.1 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -150,8 +150,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Usage API | na |
 | MCP Registry Listing | na |
 | Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ibou-com/](https://apis.io/providers/ibou-com/).
 
